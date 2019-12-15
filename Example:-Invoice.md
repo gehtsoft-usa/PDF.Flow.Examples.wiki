@@ -3,6 +3,8 @@
 This example demonstrates a simple document that uses a table to customize layout of the information on a page.
 Example also demonstrates usage of different fonts, URL, image and line.
 
+The example source is available in [repo](https://github.com/gehtsoft-usa/PDF.Flow/tree/master/Examples/Invoice)
+
 # Prerequisites 
 
 1) Visual Studio 2017 or above is installed.
