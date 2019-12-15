@@ -8,10 +8,10 @@ Links:
 
 1) [Get the package at nuget.org](https://www.nuget.org/packages/Gehtsoft.PDFFlow/)
 
-2) [Read online documentation](http://docs.gehtsoftusa.com/pdfflow/web-content.html#index.html)
+2) [Read the online documentation](http://docs.gehtsoftusa.com/pdfflow/web-content.html#index.html)
 
 3) [Follow #pdfflow tag at linkedin for announcements.](https://www.linkedin.com/feed/hashtag/?keywords=%23pdfflow)
 
-4) [The support forum at fxcodebase.com](http://fxcodebase.com/code/viewforum.php?f=56)
+4) [Visit the support forum at fxcodebase.com](http://fxcodebase.com/code/viewforum.php?f=56)
 
-5) [Use github to report issues](https://github.com/gehtsoft-usa/PDF.Flow/issues)
+5) [Use the github issue tracking to report issues and problems](https://github.com/gehtsoft-usa/PDF.Flow/issues)
