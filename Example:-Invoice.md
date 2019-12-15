@@ -371,4 +371,5 @@ internal static void AddFooter(Section s)
 ```
 
 4. Generated PDF file should look as shown below:
-![Document Preview](http://www.fxcodebase.com/code/download/file.php?mode=view&id=26965)
+![Document Preview](http://docs.gehtsoftusa.com/bin/res/pdf/example_invoice.png)
+
