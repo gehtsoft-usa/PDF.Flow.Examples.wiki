@@ -26,9 +26,18 @@ The permissive license allows you to use the library for free in any open-source
 
 Act now! 
 
-Get your copy of a brand-new PDF generation solution at https://www.nuget.org/packages/Gehtsoft.PDFFlow/
-Exhaustive documentation is available at http://docs.gehtsoftusa.com/pdfflow/web-content.html#index.html
+Get your copy of a brand-new PDF generation solution at 
+https://www.nuget.org/packages/Gehtsoft.PDFFlow/
+
+Exhaustive documentation is available at 
+http://docs.gehtsoftusa.com/pdfflow/web-content.html#index.html
+
 Should you have any questions, please do not hesitate to use our free support forum at http://www.fxcodebase.com/code/viewforum.php?f=56
+
 If you need dedicated technical support, please contact our sales representative at https://gehtsoftusa.com/contact/. 
- Subscribe to our news feed, follow #pdfflow tag, or join http://fxcodebase.com community to stay informed! Soon we will publish a series of articles explaining how to use the benefits of the new library.
+
+Subscribe to our news feed, follow #pdfflow tag at linkedin, or join http://fxcodebase.com community to stay informed! 
+
+Soon we will publish a series of articles explaining how to use the benefits of the new library.
+
 The PDF Flow library uses a well-known and proven libHaru library as the PDF generator. If all you need is to create a simple single-page document, please do not hesitate to use our cross-platform build of libHaru at https://www.nuget.org/packages/Haru.Net/
