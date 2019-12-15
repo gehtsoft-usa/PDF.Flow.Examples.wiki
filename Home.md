@@ -10,7 +10,7 @@ Links:
 
 2) [Read online documentation](http://docs.gehtsoftusa.com/pdfflow/web-content.html#index.html)
 
-3) [#pdfflow tag at linkedin.  Follow for announcements.](https://www.linkedin.com/feed/hashtag/?keywords=%23pdfflow)
+3) [Follow #pdfflow tag at linkedin for announcements.](https://www.linkedin.com/feed/hashtag/?keywords=%23pdfflow)
 
 4) [The support forum at fxcodebase.com](http://fxcodebase.com/code/viewforum.php?f=56)
 
