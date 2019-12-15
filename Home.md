@@ -13,3 +13,5 @@ Links:
 3) [#pdfflow tag at linkedin.  Follow for announcements.](https://www.linkedin.com/feed/hashtag/?keywords=%23pdfflow)
 
 4) [The support forum at fxcodebase.com](http://fxcodebase.com/code/viewforum.php?f=56)
+
+5) [Use github to report issues](https://github.com/gehtsoft-usa/PDF.Flow/issues)
