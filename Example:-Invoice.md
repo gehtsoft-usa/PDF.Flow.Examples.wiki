@@ -375,3 +375,8 @@ internal static void AddFooter(Section s)
 4. Generated PDF file should look as shown below:
 ![Document Preview](http://docs.gehtsoftusa.com/bin/res/pdf/example_invoice.png)
 
+Comments? Thoughts? 
+
+Join discussion at fxcodebase:
+
+http://www.fxcodebase.com/code/viewtopic.php?f=56&t=69237
