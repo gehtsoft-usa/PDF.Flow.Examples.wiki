@@ -246,7 +246,7 @@ Then call sub-methods which will generate parts of our document in the current s
 Method AddInvoiceSection() should return DocumentBuilder, so we could call builder’s method Build() as described in 3.4:
 ```csharp
 return builder;
-```csharp
+```
 
 3.6. Change Section settings:
 
@@ -258,6 +258,7 @@ internal static void SetSectionSettings(Section s)
     .SetOrientation(PageOrientation.Portrait)
     .SetNumerationStyle(NumerationStyle.Arabic);
 }
+```
 
 3.7. Add invoice title as a Paragraph. 
 
