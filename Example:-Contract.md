@@ -329,3 +329,9 @@ internal static void AddLastFooter(Section s)
 #### 4. Generated **PDF file** should look as shown below:
 
 [contract.pdf](http://docs.gehtsoftusa.com/bin/res/pdf/Contract.pdf)
+
+Comments? Thoughts?
+
+Join discussion at fxcodebase:
+
+http://www.fxcodebase.com/code/viewtopic.php?f=56&t=69271
