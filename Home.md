@@ -8,6 +8,8 @@ Examples:
 
 1) [Invoice](https://github.com/gehtsoft-usa/PDF.Flow/wiki/Example:-Invoice)
 
+2) [Rental Contract](https://github.com/gehtsoft-usa/PDF.Flow/wiki/Example:-Contract)
+
 Links:
 
 1) [Get the package at nuget.org](https://www.nuget.org/packages/Gehtsoft.PDFFlow/)
