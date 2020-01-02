@@ -10,6 +10,8 @@ Examples:
 
 2) [Rental Contract](https://github.com/gehtsoft-usa/PDF.Flow/wiki/Example:-Contract)
 
+3) [Complex Tables or LogBook Example](https://github.com/gehtsoft-usa/PDF.Flow/wiki/Example:-LogBook)
+
 Links:
 
 1) [Get the package at nuget.org](https://www.nuget.org/packages/Gehtsoft.PDFFlow/)
