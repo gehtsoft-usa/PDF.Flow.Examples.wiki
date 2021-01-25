@@ -39,7 +39,7 @@ PDFFlow Library comes with a number of examples. Each example is accompanied by 
 * #### Resume
   In this [example](https://github.com/gehtsoft-usa/PDF.Flow.Examples/tree/master/Examples/Resume), we generate a sample resume/CV. The example demonstrates a simple multi-page document that includes the right repeating area on both pages (even and odd) with the same content and document flow area on the left side of the page. This example also demonstrates the usage of the vertical line (between the document flow and the repeating area) and clickable URLs. See the [article](https://github.com/gehtsoft-usa/PDF.Flow.Examples/blob/master/Examples/Resume/Resume%20article.md) that comes with the example for best practices and some formatting tips.
 
-* #### Travel Insurance
+* #### Travel Insurance Claim Form
   The [example](https://github.com/gehtsoft-usa/PDF.Flow.Examples/tree/master/Examples/TravelInsurance) shows how to generate a typical Travel Insurance Claim Form document. The example demonstrates how to create a two-page document that contains many fill-in forms and images. This example also shows how to divide a page into tables, configure its titles and borders, add multiple paragraphs and checkboxes into cells. The accompanying [article](https://github.com/gehtsoft-usa/PDF.Flow.Examples/blob/master/Examples/TravelInsurance/TravelInsurance%20article.md) is a good place to start learning from this example.
 
 
