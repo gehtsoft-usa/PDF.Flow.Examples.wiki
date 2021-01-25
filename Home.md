@@ -1,7 +1,9 @@
-Suggested Reading:
+## Suggested Reading
 
 1) [PDFFlow Release Announcements](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDF.Flow-Releases)
 2) Learn the difference between the [Open Source](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDFFlow-Licenses), [Non-Commercial](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDFFlow-Licenses), and [Commercial](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDFFlow-Licenses) licenses.
+
+## Examples
 
 PDFFlow Library comes with a [number of examples](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki//Examples). Each example is accompanied by a how-to article, which makes it a breeze to get going and create your own documents quickly. We add new real-world examples regularly, so check back the [examples page](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki//Examples) or sign-up for our [email list](http://www.pdfflow.io/) :
 
@@ -21,7 +23,7 @@ PDFFlow Library comes with a [number of examples](https://github.com/gehtsoft-us
 * [Tutorial (Book)](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#tutorial-book)
 
 
-Links:
+## Additional Links
 
 1) [Get the latest package at nuget.org](https://www.nuget.org/packages/Gehtsoft.PDFFlowLib/)
 
