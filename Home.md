@@ -27,7 +27,7 @@ Links:
 
 2) [Read the online documentation](http://docs.gehtsoftusa.com/pdfflow/web-content.html#index.html)
 
-3) [Follow #pdfflow tag at LinkedIn for announcements.](https://www.linkedin.com/feed/hashtag/?keywords=%23pdfflow)
+3) Follow [#pdfflow](https://www.linkedin.com/feed/hashtag/?keywords=%23pdfflow) tag at LinkedIn for announcements.
 
 4) [Visit the support forum at fxcodebase.com](http://fxcodebase.com/code/viewforum.php?f=56)
 
