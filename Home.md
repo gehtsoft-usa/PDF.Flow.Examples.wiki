@@ -1,25 +1,36 @@
 Suggested Reading:
 
-1) [PDF.Flow the First Release Announcement](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDF.Flow-the-First-Release-Announcement)
+1) [PDFFlow Release Announcements](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDF.Flow-Releases)
+2) Learn the difference between the [Open Source](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDFFlow-Licenses), [Non-Commercial](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDFFlow-Licenses), and [Commercial](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDFFlow-Licenses) licenses.
 
-2) [Open Source, Non-Commercial, and Development License](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDF.Flow-Open-Source,-Non-Commercial,-and-Development-License)
+PDFFlow Library comes with a [number of examples](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki//Examples). Each example is accompanied by a how-to article, which makes it a breeze to get going and create your own documents quickly. We add new real-world examples regularly, so check back the [examples page](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki//Examples) or sign-up for our [email list](http://www.pdfflow.io/) :
 
-Examples:
+* [Afterschool Agreement](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#afterschool-agreement)
+* [Airplane Ticket](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#airplane-ticket)
+* [Bank Account Statement](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#bank-account-statement)
+* [Airline Boarding Pass](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#boarding-pass)
+* [Concert Ticket](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#concert-ticket)
+* [House Rental Contract](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#house-rental-contract)
+* [LogBook with Complex Tables](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#logbook-with-complex-tables)
+* [Medical Bill](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#medical-bill)
+* [Payment Agreement](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#payment-agreement)
+* [Subscription Receipt](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#payment-agreement)
+* [Rental Agreement](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#rental-agreement)
+* [Resume](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#resume)
+* [Travel Insurance Claim Form](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#travel-insurance-claim-form)
+* [Tutorial (Book)](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/Examples#tutorial-book)
 
-1) [Invoice](https://github.com/gehtsoft-usa/PDF.Flow/wiki/Example:-Invoice)
-
-2) [Rental Contract](https://github.com/gehtsoft-usa/PDF.Flow/wiki/Example:-Contract)
-
-3) [Complex Tables or LogBook Example](https://github.com/gehtsoft-usa/PDF.Flow/wiki/Example:-LogBook)
 
 Links:
 
-1) [Get the package at nuget.org](https://www.nuget.org/packages/Gehtsoft.PDFFlow/)
+1) [Get the latest package at nuget.org](https://www.nuget.org/packages/Gehtsoft.PDFFlowLib/)
 
 2) [Read the online documentation](http://docs.gehtsoftusa.com/pdfflow/web-content.html#index.html)
 
-3) [Follow #pdfflow tag at linkedin for announcements.](https://www.linkedin.com/feed/hashtag/?keywords=%23pdfflow)
+3) [Follow #pdfflow tag at LinkedIn for announcements.](https://www.linkedin.com/feed/hashtag/?keywords=%23pdfflow)
 
 4) [Visit the support forum at fxcodebase.com](http://fxcodebase.com/code/viewforum.php?f=56)
 
-5) [Use the github issue tracking to report issues and problems](https://github.com/gehtsoft-usa/PDF.Flow/issues)
+5) [Use the GitHub issue tracking to report issues and problems](https://github.com/gehtsoft-usa/PDF.Flow/issues)
+
+6) [Join the email list for even more examples, tips and tricks and updates]((http://www.pdfflow.io/)
