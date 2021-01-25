@@ -1,4 +1,6 @@
-PDFFlow Library comes with a number of examples. Each example is accompanied by a how-to article, which makes it a breeze to create your own documents fast. We add new real-world examples regularly, so check back or sign-up for our [email list](http://www.pdfflow.io/). All our examples are fully open-source and are published under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0).
+PDFFlow Library comes with a number of examples. Each example is accompanied by a how-to article, which makes it a breeze to create your own documents fast. We add new real-world examples regularly, so check back or sign-up for our [email list](http://www.pdfflow.io/). All our examples are fully open-source and are published under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0). 
+
+If you would like to submit some new ideas for documents you are working on or would find useful, please post a question on our [support forum](http://www.fxcodebase.com/code/viewforum.php?f=56).
 
 * #### Afterschool Agreement
   This [example](https://github.com/gehtsoft-usa/PDF.Flow.Examples/tree/master/Examples/AfterschoolAgreement) shows how to create a real agreement for an afterschool program with forms to fill out, images, and formatting options.  
