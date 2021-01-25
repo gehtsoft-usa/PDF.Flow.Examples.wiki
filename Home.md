@@ -33,4 +33,4 @@ Links:
 
 5) [Use the GitHub issue tracking to report issues and problems](https://github.com/gehtsoft-usa/PDF.Flow/issues)
 
-6) [Join the email list for even more examples, tips and tricks and updates]((http://www.pdfflow.io/)
+6) [Join the email list for even more examples, tips and tricks, and updates](http://www.pdfflow.io/)
