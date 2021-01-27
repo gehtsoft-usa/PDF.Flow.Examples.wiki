@@ -36,3 +36,5 @@ PDFFlow Library comes with a [number of examples](https://github.com/gehtsoft-us
 5) [Use the GitHub issue tracking to report issues and problems](https://github.com/gehtsoft-usa/PDF.Flow/issues)
 
 6) [Join the email list for even more examples, tips and tricks, and updates](http://www.pdfflow.io/)
+
+Can't find what you're looking for? Send our support team a note at support@pdfflow.io
