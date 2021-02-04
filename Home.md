@@ -35,7 +35,7 @@ PDFFlow Library comes with a [number of examples](https://github.com/gehtsoft-us
 
 4) [Visit the support forum at fxcodebase.com](http://fxcodebase.com/code/viewforum.php?f=56)
 
-5) [Use the GitHub issue tracking to report issues and problems](https://github.com/gehtsoft-usa/PDF.Flow/issues)
+5) [Use the GitHub issue tracking to report issues and problems](https://github.com/gehtsoft-usa/PDF.Flow.Examples/issues)
 
 6) [Join the email list for even more examples, tips and tricks, and updates](http://www.pdfflow.io/)
 
