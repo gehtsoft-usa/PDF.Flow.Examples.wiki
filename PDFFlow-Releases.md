@@ -21,7 +21,6 @@ Download the library at https://www.nuget.org/packages/Gehtsoft.PDFFlowLib/2.0.2
 ## v2.0.1 2021-01-21
 Download the library at https://www.nuget.org/packages/Gehtsoft.PDFFlowLib/2.0.1
 ### Release Notes
-Download the library at https://www.nuget.org/packages/Gehtsoft.PDFFlowLib/2.0.1
 
 #### Important note: The 2.x.x versions are not backward compatible with the previous (1.2.7 or earlier) versions of the library.
 
