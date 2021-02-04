@@ -1,6 +1,6 @@
 ## Suggested Reading
 
-1) [PDFFlow Release Announcements](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDF.Flow-Releases)
+1) [PDFFlow Release Announcements](https://github.com/gehtsoft-usa/PDF.Flow.Examples/wiki/PDFFlow-Releases)
 2) Learn the difference between the [Open Source](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDFFlow-Licenses), [Non-Commercial](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDFFlow-Licenses), and [Commercial](https://github.com/gehtsoft-usa/PDF.Flow/wiki/PDFFlow-Licenses) licenses.
 
 ## Examples
