@@ -3,7 +3,7 @@ PDFFlow Library comes with a number of examples. Each example is accompanied by 
 If you would like to submit some new ideas for documents you are working on or would find useful, please post a question on our [support forum](http://www.fxcodebase.com/code/viewforum.php?f=56).
 
 * #### Afterschool Agreement
-  This [example](https://github.com/gehtsoft-usa/PDF.Flow.Examples/tree/master/Examples/AfterschoolAgreement) shows how to create a real agreement for an afterschool program with forms to fill out, images, and formatting options. The resulting PDF is located in [/results](
+  This [example](https://github.com/gehtsoft-usa/PDF.Flow.Examples/tree/master/Examples/AfterschoolAgreement) shows how to create a real agreement for an afterschool program with forms to fill out, images, and formatting options. 
 
 * #### Airplane Ticket 
   Create a real-world airplane ticket in just a short time with this [example](https://github.com/gehtsoft-usa/PDF.Flow.Examples/tree/master/Examples/AirplaneTicket). 
