@@ -1,3 +1,39 @@
+## v2.1.1 2021-06-08
+### Release Notes
+Download the library at https://www.nuget.org/packages/Gehtsoft.PDFFlowLib
+#### Important note: The 2.x.x versions are not backward compatible with the previous (1.2.7 or earlier) versions of the library.
+
+### New features:
+- Added the Page count element
+- Improved validation of content item models
+- Added ability to measure text width for a higher precision layouting
+
+### Fixes:
+- Fixed: Significantly reduced the resulting file's sizes and improved the document generation speed
+- Fixed: Inline image padding works correctly now
+- Fixed: Table column widths are properly calculated when specified by the user
+- Fixed: Various table layouting and precision improvements
+- Fixed: Content item's KeepWithNext property works correctly now
+
+## v2.1.0 2021-03-16
+### Release Notes
+Download the library at https://www.nuget.org/packages/Gehtsoft.PDFFlowLib
+#### Important note: The 2.x.x versions are not backward compatible with the previous (1.2.7 or earlier) versions of the library.
+
+### New features:
+- You can set paddings for images.
+- We’ve added support for integration with Gehtsoft.PDFFlowLib.Barcodes - an extension library for adding barcodes.
+- Now you can see summary comments for all types, methods, and parameters that can be viewed via the IDE.
+
+### Fixes:
+- Fixed: The vertical alignment in a table cell doesn’t take into account the top and bottom borders of the content element.
+- Fixed: Incorrect calculation of the top position of the table after a page break.
+- Fixed: When calculating the position of content in a table cell with colspan, paddings are not taken into account.
+- Fixed: When using rowspan, table cells are collapsing. 
+- Fixed: In a complex table with rowspan, a nested table has a wrong position. 
+- Fixed: NullReferenceException when calling the AddInlineImage method with a byte array.
+- Fixed: Auto calculation of table row height doesn’t work with a small font.
+
 ## v2.0.2 2021-02-04
 ### Release Notes
 Download the library at https://www.nuget.org/packages/Gehtsoft.PDFFlowLib/2.0.2
